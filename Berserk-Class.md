@@ -8,13 +8,13 @@
 - Base Armor / Per Level
 - > 0 / + 1
 # Passive
-- Health regeneration per round is bigger when you are hurt
+- Health Turbo (Health regeneration per round is bigger when you are hurt)
 - > 0.5% per life every 2% life lose
-- Damage is bigger when you are hurt
+- Damage Turbo (Damage is bigger when you are hurt)
 - > 3% more damage per 5% life lose (60% max)
-- Cannot use elemental magics
+- Magical Block (Cannot use elemental magics)
 - > all elemental damage skills is disabled
-- Cannot have pets
+- Pets Block (Cannot have pets)
 - > all tameable pets is disable for this class
-- Cannot be Silence
+- Noisy (Cannot be Silence)
 - > impossible to use stealth mode
