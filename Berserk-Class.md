@@ -13,7 +13,7 @@
 - Health Turbo (Health regeneration per round is bigger when you are hurt)
 - > 0.5% Base Life every 2% life lose
 - Damage Turbo (Damage is bigger when you are hurt)
-- > 3% more damage per 5% life lose (60% max)
+- > 3% more damage per 5% life lose
 - Magical Block (Cannot use elemental magics)
 - > all elemental damage skills is disabled
 - Pets Block (Cannot have pets)
