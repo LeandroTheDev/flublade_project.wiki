@@ -9,3 +9,4 @@ Welcome to the Flublade Project wiki!
 
 - [Skills](https://github.com/LeandroTheDev/flublade_project/wiki/Skills)
 - [Stats](https://github.com/LeandroTheDev/flublade_project/wiki/Stats)
+- [Enemies](https://github.com/LeandroTheDev/flublade_project/wiki/Stats)
