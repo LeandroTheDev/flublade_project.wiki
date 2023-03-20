@@ -7,8 +7,6 @@
 - > 2 / + 0.5
 - Base Armor / Per Level
 - > 0 / + 1
-- Base HP / Per Level
-- > 20 / + 2
 # Passive
 - Health Turbo (Health regeneration per round is bigger when you are hurt)
 - > 0.5% Base Life every 2% life lose
