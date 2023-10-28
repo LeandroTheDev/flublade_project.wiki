@@ -1,4 +1,6 @@
 # Stats
+- Base Life / Per Level
+- > 20 / + 3
 - Base Strength / Per Level
 - > 12 / + 2
 - Base Agility / Per Level
